@@ -1,0 +1,3 @@
+# XLSX, CSV и ZIP обрабатываются стандартной библиотекой Python.
+streamlit==1.68.0
+tzdata==2026.6

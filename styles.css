@@ -1,0 +1,117 @@
+.stMainBlockContainer {
+    max-width: 1380px;
+    padding: 3.25rem clamp(1.25rem, 3vw, 2.75rem) 2rem;
+}
+
+.stAppDeployButton,
+.stMainMenu {
+    display: none;
+}
+
+.st-key-brand {
+    margin-bottom: 0.9rem;
+}
+
+.st-key-brand strong {
+    color: #423269;
+    font-size: 1.4rem;
+}
+
+.st-key-brand p {
+    margin-bottom: 0;
+}
+
+.stSidebar [data-testid="stRadioGroup"] {
+    gap: 0.2rem;
+    align-items: stretch;
+    width: 100%;
+}
+
+.stSidebar [data-testid="stRadioOption"] {
+    width: 100%;
+    border-radius: 0.55rem;
+    padding: 0.62rem 0.75rem;
+    cursor: pointer;
+}
+
+.stSidebar [data-testid="stRadioOption"] > div > div:first-child {
+    display: none;
+}
+
+.stSidebar [data-testid="stRadioOption"]:hover {
+    background: #F5F6FA;
+}
+
+.stSidebar [data-testid="stRadioOption"]:has(input:checked) {
+    background: #EDE8FA;
+}
+
+.stSidebar [data-testid="stRadioOption"]:has(input:checked) p {
+    color: #583E83;
+    font-weight: 700;
+}
+
+.stSidebar [data-testid="stRadioOption"]:focus-within {
+    outline: 2px solid #72539C;
+    outline-offset: -2px;
+}
+
+.st-key-page-heading {
+    margin-bottom: 0.45rem;
+}
+
+.st-key-page-heading h1 {
+    font-size: clamp(1.65rem, 3vw, 2rem);
+    line-height: 1.2;
+    padding: 0 0 0.3rem;
+}
+
+.stMain h3 {
+    font-size: 1.15rem;
+    padding-top: 0;
+}
+
+.stMain [data-testid="stLayoutWrapper"]:has(> .st-key-backup-reminder) {
+    position: sticky;
+    top: 3.75rem;
+    z-index: 2;
+}
+
+.st-key-backup-reminder {
+    background: #F5F6FA;
+}
+
+.st-key-overview-metrics .stVerticalBlock:has(> .stElementContainer > .stMetric) {
+    background: #FFFFFF;
+    border-radius: 0.75rem;
+}
+
+.st-key-overview-metrics [data-testid="stMetricLabel"],
+.st-key-overview-metrics [data-testid="stMetricValue"] {
+    justify-content: center;
+    text-align: center;
+}
+
+.st-key-overview-metrics [data-testid="stMetricLabel"] {
+    display: flex;
+}
+
+.st-key-overview-metrics [data-testid="stMetricValue"] {
+    color: #423269;
+    font-weight: 700;
+}
+
+@media (max-width: 680px) {
+    .stMainBlockContainer {
+        padding: 3.25rem 1rem 1.5rem;
+    }
+
+    :is(.st-key-page-heading, .st-key-overview-metrics, .st-key-task-filters) [data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+    }
+
+    :is(.st-key-page-heading, .st-key-overview-metrics, .st-key-task-filters) [data-testid="stColumn"] {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+}

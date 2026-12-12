@@ -1,0 +1,12 @@
+/data_input/
+/design_reference/
+/exports/
+/backups/
+/Описание_комплекта.txt
+/.venv/
+/.streamlit/secrets.toml
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.log
